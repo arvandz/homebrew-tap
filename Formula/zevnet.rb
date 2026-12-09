@@ -1,29 +1,29 @@
 class Zevnet < Formula
   desc "zevnet: a faster, steadier connection, smart DNS, proxies and private team networks"
   homepage "https://zaryn.xyz"
-  version "0.36.0"
+  version "0.36.1"
   license :cannot_represent
 
   depends_on "arvandz/tap/zev"
 
   on_macos do
     on_arm do
-      url "https://zaryn.xyz/dl/zev/0.36.0/zevnet-0.36.0-aarch64-macos.tar.gz"
-      sha256 "7eef99f6fa8a7822f5f8df2a8ed02b049b7cc7b041763af0ce5eb03cab7ef29f"
+      url "https://zaryn.xyz/dl/zev/0.36.1/zevnet-0.36.1-aarch64-macos.tar.gz"
+      sha256 "ced5b206385a76a1eb20465aa12b5115ec55b0dba8986338e4f7996bf2217ff5"
     end
     on_intel do
-      url "https://zaryn.xyz/dl/zev/0.36.0/zevnet-0.36.0-x86_64-macos.tar.gz"
-      sha256 "6e244eb48aed6841124a4e5a0a451ccf137d841bf79aff5162b9d7a024c3bd45"
+      url "https://zaryn.xyz/dl/zev/0.36.1/zevnet-0.36.1-x86_64-macos.tar.gz"
+      sha256 "93d49a4254b94175deea287e16d98bf496600012cdfba2660cb6bf2bae506478"
     end
   end
   on_linux do
     on_arm do
-      url "https://zaryn.xyz/dl/zev/0.36.0/zevnet-0.36.0-aarch64-linux.tar.gz"
-      sha256 "5d45f914783f39166b1a1c674789531af165920230df978a09032fe055fe5fc0"
+      url "https://zaryn.xyz/dl/zev/0.36.1/zevnet-0.36.1-aarch64-linux.tar.gz"
+      sha256 "72e66202ed27c43933a3eba3da6704cb7ad1c2e02f3482304632ba8bd7d159c0"
     end
     on_intel do
-      url "https://zaryn.xyz/dl/zev/0.36.0/zevnet-0.36.0-x86_64-linux.tar.gz"
-      sha256 "d546f652ffb97c50b63f2c7d4e6a100cedbdffb8b1556645ab28b8a632021947"
+      url "https://zaryn.xyz/dl/zev/0.36.1/zevnet-0.36.1-x86_64-linux.tar.gz"
+      sha256 "d347a99ccf5f572e5c93300bffcabf2e6ac2d0e8f20874e7428162b2cedebc19"
     end
   end
 
