@@ -1,27 +1,27 @@
 class Zev < Formula
   desc "Version control for code, models and data, with private team networks"
   homepage "https://zaryn.xyz"
-  version "0.37.0"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://zaryn.xyz/dl/zev/0.37.0/zev-0.37.0-aarch64-macos.tar.gz"
-      sha256 "eab06a59565576dd8c80a75d9f408ced409fa726fa59ccaf028f676b44c73dde"
+      url "https://zaryn.xyz/dl/zev/0.38.0/zev-0.38.0-aarch64-macos.tar.gz"
+      sha256 "16d0c357251d3513f94f6ac6b60eee270fa0b06cf7d3ba79a950fe9c3b6851e6"
     end
     on_intel do
-      url "https://zaryn.xyz/dl/zev/0.37.0/zev-0.37.0-x86_64-macos.tar.gz"
-      sha256 "c6f6c101f961f75ea9f1387f49b74f8e077b0ac3e779dad597816afc1a1b6717"
+      url "https://zaryn.xyz/dl/zev/0.38.0/zev-0.38.0-x86_64-macos.tar.gz"
+      sha256 "85e935eae7e2b9a7dcbe0ae63bcc4d5560bde0046b8ae44e1a84e92d8b33e1dc"
     end
   end
   on_linux do
     on_arm do
-      url "https://zaryn.xyz/dl/zev/0.37.0/zev-0.37.0-aarch64-linux.tar.gz"
-      sha256 "e72bb9d928fa6e4ecfa8807df993051c826be154dc623354ba8ac00b76a705c7"
+      url "https://zaryn.xyz/dl/zev/0.38.0/zev-0.38.0-aarch64-linux.tar.gz"
+      sha256 "91904e99756e8151f9d30f48197f23e3e317021256d0e3b889f3f72a5e058280"
     end
     on_intel do
-      url "https://zaryn.xyz/dl/zev/0.37.0/zev-0.37.0-x86_64-linux.tar.gz"
-      sha256 "6162f50635f5fcf899d3d1a0c2c6f0ce93c1a45b887d0141bf72295049bf3a04"
+      url "https://zaryn.xyz/dl/zev/0.38.0/zev-0.38.0-x86_64-linux.tar.gz"
+      sha256 "b905bc07fbf8088d8f306bad3149665ee3ee8febebfddb72c04e4c235c33bbba"
     end
   end
 
